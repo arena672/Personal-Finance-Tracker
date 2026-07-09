@@ -57,7 +57,7 @@ Personal-Finance-Tracker/
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 The project uses a single table:
 
@@ -74,7 +74,7 @@ The project uses a single table:
 
 ---
 
-## 📊 Dashboard
+## Dashboard
 
 The dashboard provides:
 
@@ -98,7 +98,7 @@ The dashboard provides:
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Laxmi Yadav**
 
